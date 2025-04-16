@@ -48,7 +48,7 @@ export function InstructionsModal() {
                   </div>
                   <div className="ml-3">
                     <h4 className="text-sm font-medium text-gray-900">Connect Your Wallet</h4>
-                    <p className="mt-1 text-xs text-gray-500">Click the "Connect Wallet" button in the top right to link your MetaMask or other Web3 wallet. Make sure you're connected to the Goerli testnet.</p>
+                    <p className="mt-1 text-xs text-gray-500">Click the "Connect Wallet" button in the top right to link your MetaMask or other Web3 wallet. Make sure you're connected to the Sepolia testnet.</p>
                   </div>
                 </div>
                 

@@ -231,7 +231,7 @@ export function SendTransactionCard() {
                       {txStatus === "success" && txHash && (
                         <div className="mt-2">
                           <a
-                            href={`https://goerli.etherscan.io/tx/${txHash}`}
+                            href={`https://sepolia.etherscan.io/tx/${txHash}`}
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-sm font-medium text-blue-600 hover:text-blue-500"

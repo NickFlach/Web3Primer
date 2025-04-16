@@ -25,11 +25,11 @@ export function WelcomeBanner() {
         <div className="text-sm flex justify-between items-center">
           <span>
             Using: 
-            <span className="font-medium text-primary ml-1">{network || "Goerli Testnet"}</span>
+            <span className="font-medium text-primary ml-1">{network || "Sepolia Testnet"}</span>
           </span>
           <div className="flex space-x-3">
             <InstructionsModal />
-            <a href="https://goerli-faucet.pk910.de/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-indigo-700">
+            <a href="https://sepoliafaucet.com/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-indigo-700">
               <i className="fa-solid fa-faucet-drip mr-1"></i>
               Get Test ETH
             </a>
