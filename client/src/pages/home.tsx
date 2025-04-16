@@ -6,6 +6,8 @@ import { BlockchainStatsCard } from "@/components/web3/BlockchainStatsCard";
 import { KeyConceptsCard } from "@/components/web3/KeyConceptsCard";
 import { CodeSnippetCard } from "@/components/web3/CodeSnippetCard";
 import { WelcomeBanner } from "@/components/web3/WelcomeBanner";
+import { ResourcesCard } from "@/components/web3/ResourcesCard";
+import { LearningPathCard } from "@/components/web3/LearningPathCard";
 import { useWallet } from "@/components/web3/WalletContext";
 import { TooltipProvider } from "@/components/ui/tooltip";
 
@@ -104,6 +106,8 @@ export default function Home() {
               <BlockchainStatsCard />
               <KeyConceptsCard />
               <CodeSnippetCard />
+              <ResourcesCard />
+              <LearningPathCard />
             </div>
           </div>
         </main>
