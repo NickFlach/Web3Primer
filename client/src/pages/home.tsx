@@ -4,7 +4,7 @@ import { WalletInfoCard } from "@/components/web3/WalletInfoCard";
 import { SendTransactionCard } from "@/components/web3/SendTransactionCard";
 import { BlockchainStatsCard } from "@/components/web3/BlockchainStatsCard";
 import { KeyConceptsCard } from "@/components/web3/KeyConceptsCard";
-import { CodeSnippetCard } from "@/components/web3/CodeSnippetCard";
+import { EnhancedCodeSnippetCard } from "@/components/web3/EnhancedCodeSnippetCard";
 import { WelcomeBanner } from "@/components/web3/WelcomeBanner";
 import { ResourcesCard } from "@/components/web3/ResourcesCard";
 import { LearningPathCard } from "@/components/web3/LearningPathCard";
@@ -105,7 +105,7 @@ export default function Home() {
             <div className="space-y-8">
               <BlockchainStatsCard />
               <KeyConceptsCard />
-              <CodeSnippetCard />
+              <EnhancedCodeSnippetCard />
               <ResourcesCard />
               <LearningPathCard />
             </div>
