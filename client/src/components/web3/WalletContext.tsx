@@ -148,7 +148,7 @@ export function WalletProvider({ children }: { children: ReactNode }) {
       const balance = await provider.getBalance(address);
 
       setProvider(provider);
-      setNetwork(network.name === "unknown" ? "Goerli Testnet" : network.name);
+      setNetwork(network.name === "unknown" ? "Sepolia Testnet" : network.name);
       setSigner(signer);
       setAddress(address);
       setBalance(ethers.formatEther(balance));
